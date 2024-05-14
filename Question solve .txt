@@ -1,1 +1,6 @@
 1) Validate binary search tree. 
+
+
+2)Binary search tree iterator 
+3)Find the mode in birnay search tree 
+4) N ary Tree preorder traversal . (DO it for all like postorder also for the level order ) . 
