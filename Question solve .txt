@@ -4,13 +4,16 @@ Day 1:
 Day 2:
 1)Conver sorted array into the binary search tree. 
 
-Day 4:
+Day 4:(17-05-2024)
 1)Delete leaves with given value
 2) Count nodes in complete binary tree.
 3)Requirement needed to construct unique binary tree.(Geeksforgeeks).
 4) Binary Tree Paths.
 5) Root to leaf path.
+6)Find the pair given difference.(geeks for geeks).
 
+
+Remain:-
 2)Binary search tree iterator 
 3)Find the mode in birnay search tree 
 4) N ary Tree preorder traversal . (DO it for all like postorder also for the level order ) . 
