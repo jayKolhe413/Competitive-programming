@@ -6,7 +6,7 @@ Day 2:
 
 Day 4:
 1)Delete leaves with given value
-
+2) Count nodes in complete binary tree.
 
 
 2)Binary search tree iterator 
