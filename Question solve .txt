@@ -9,7 +9,7 @@ Day 4:
 2) Count nodes in complete binary tree.
 3)Requirement needed to construct unique binary tree.(Geeksforgeeks).
 4) Binary Tree Paths.
-
+5) Root to leaf path.
 
 2)Binary search tree iterator 
 3)Find the mode in birnay search tree 
