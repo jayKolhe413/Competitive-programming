@@ -7,8 +7,13 @@ Day 2:
 Day 4:
 1)Delete leaves with given value
 2) Count nodes in complete binary tree.
-3)Requirement needed to construct unique binary tree.
+3)Requirement needed to construct unique binary tree.(Geeksforgeeks).
+
+
 
 2)Binary search tree iterator 
 3)Find the mode in birnay search tree 
 4) N ary Tree preorder traversal . (DO it for all like postorder also for the level order ) . 
+5)Print binary Tree (leetcode 655).
+6) Valide binary tree node. 
+7) Count the nodes with highest score.
