@@ -4,6 +4,10 @@ Day 1:
 Day 2:
 1)Conver sorted array into the binary search tree. 
 
+Day 4:
+1)Delete leaves with given value
+
+
 
 2)Binary search tree iterator 
 3)Find the mode in birnay search tree 
