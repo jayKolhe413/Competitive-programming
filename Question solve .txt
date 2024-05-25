@@ -12,6 +12,13 @@ Day 4:(17-05-2024)
 5) Root to leaf path.
 6)Find the pair given difference.(geeks for geeks).
 
+Day 5(25-05-2024)
+1) leaders in array (playlist of gfg) (Array Data structure)
+
+
+
+
+
 
 Remain:-
 2)Binary search tree iterator 
