@@ -5,6 +5,18 @@
    Full binary tree is tree where each node will either have 0 or 2 children . 
    Complete binary tree is tree where all levels are completely filled except the last possible level. Last level is filled from left to right. 
    DFS = Stack , BFS = Queue . 
+   NoSQL Databases
+    Document Stores (e.g., MongoDB): Store data in JSON-like documents, allowing nested values.
+    Key-Value Stores (e.g., Redis): Store data as key-value pairs, suitable for caching and real-time applications.
+
+   *) ACID Properties are essential for ensuring reliable and consistent database transactions.
+        Atomicity ensures that transactions are indivisible and fully completed or fully rolled back. A transaction (a series of actions) must be completed entirely or not done at all.
+        Consistency maintains the validity of data before and after transactions.
+        Isolation manages how concurrent transactions interact, preventing conflicts.
+        Durability guarantees that once a transaction is committed, it remains so permanently.Durability guarantees that once a transaction is completed, the changes made will persist, even if there's a system crash or power failure immediately afterward.
+        SQL Databases inherently support ACID properties, making them ideal for applications requiring strict data integrity.
+        NoSQL Databases offer flexibility and scalability but may have varied support for ACID properties, often prioritizing availability and partition tolerance.
+
 2)  Stack Applications
         1)Function Call Management:
 
@@ -57,3 +69,36 @@ Project 1 : -
     After this there are some place are vacant or some student get promoted to higher collage so they also create vacancy To fill such vacany stop round is get conducted .
     In this round student from other collage and also the student from the same collage with lower branch try to apply the higher branch . For that purpose Same rule as the above is implemented but with no preference of category only according to the scores. 
     So we place the student in the priority queue according to their marks then the student goes through catagorical system . 
+
+Project 2 : -
+    An API is a set of rules and protocols that allows different software applications to communicate with each other. 
+    It defines the methods and data formats that applications can use to request and exchange information. eg : - Operating system APIs, library APIs
+    A REST API is a specific type of web API that adheres to the principles of REST (Representational State Transfer) architectural style. 
+    It uses standard HTTP methods and is designed to be stateless(Each request is independent of each other),cachable(Data can be cached and serve fast), scalable, and simple. eg : - Twitter API, GitHub API.
+    CRUD in REST API is called as HTTP verbs or HTTP methods(GET,POST,PUT,DELETE).
+    Axios is commonly used to interact with APIs.
+    1. Component
+        A building block of a React application. Components can be functional or class-based, and they encapsulate the UI and behavior.
+    2. JSX (JavaScript XML)
+        A syntax extension for JavaScript that allows you to write HTML-like code within JavaScript. It makes it easy to create React elements.
+    3. Props (Properties)
+        Short for properties, props are a way to pass data from parent to child components in React. They are immutable.
+    4. Hooks 
+        Hooks allow function components to have access to state and other React features. 
+        1) useState = The React useState Hook allows us to track state in a function component.
+                useState accepts an initial state and returns two values:
+                     The current state.
+                     A function that updates the state.
+        2) useEffect = he useEffect Hook allows you to perform side effects in your components.
+                Some examples of side effects are: fetching data, directly updating the DOM, and timers.
+                useEffect accepts two arguments. The second argument is optional.
+                useEffect(<function>, <dependency>)
+        5)Redux
+            A state management library often used with React to manage application state in a predictable way using a single source of truth.
+    
+    The application allows users to search for their favorite movies and TV series, view trailers, and access detailed information about each title. 
+    I have used the TMDB API to fetch real-time data and implemented features to enhance user experience.
+
+    React Context API is a feature introduced in React 16.3
+    Challenges and Solutions: "One of the main challenges was handling the vast amount of data from the TMDB API efficiently".
+    Future Enhancements :  I plan to add features like real-time notifications for new releases, social sharing options, and integration with streaming platforms to allow users to watch directly from the app.
