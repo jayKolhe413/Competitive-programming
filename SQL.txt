@@ -1,0 +1,19 @@
+1) What is the difference between the DELETE and TRUNCATE command in sql?   
+->  DELETE : - 
+        1) DELETE is use to delete row in the table . 
+        2) It is DML(data manupulation language) command
+    TRUNCATE  : -
+        1) TRUNCATE is use to delete all the rows in the table .
+        2) It is DDL command 
+        3) It is faster than the DELETE  command . 
+2) What are the different subset of sql ? 
+->  1) DDL (data defination language) = consists of command that can be used to define database schema. 
+    2) DML (data manupulation language) = consists of command that can be used to manipulate data .
+    3) DCL (data control language) = include commands which deal with rights and permission and other control of database . 
+    4) TCL (transcation control language) = include commands which deal with transacation of database.
+3) What do you mean by DBMS? 
+->  Database management system is software application that interact with user , application and database itself to capture and analyse the data. 
+4) What do you mean by table and field in sql ? 
+->  Table refers to collection of data in organised manner in the form of  rows and columns. Feild refers to number of columns in table .
+5) What are JOINS in sql ?
+->  A JOIN cluase is used to combine rows and columns based on the related column between them . It is use to merge two tables . 

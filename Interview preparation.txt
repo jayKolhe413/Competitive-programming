@@ -1,0 +1,59 @@
+1)Difference between graph and tree ? 
+-> Tree is graph with N nodes with N-1 edges . For any pair (u,v) there exist only single path.
+   There exist only single parent to each node in tree where in graph it could be different . 
+   Maximum no of nodes at level i in binary tree is 2^(i). 
+   Full binary tree is tree where each node will either have 0 or 2 children . 
+   Complete binary tree is tree where all levels are completely filled except the last possible level. Last level is filled from left to right. 
+   DFS = Stack , BFS = Queue . 
+2)  Stack Applications
+        1)Function Call Management:
+
+        When a function is called, its information is pushed onto the call stack. When the function returns, the stack pops the information off. This helps manage recursive calls efficiently.
+        2)Undo Mechanism in Applications:
+
+        Applications like text editors (e.g., Microsoft Word) use stacks to implement the undo feature. Each change is pushed onto a stack, and when the user clicks "Undo," the last change is popped from the stack and reverted.
+        3)Expression Evaluation and Parsing:
+
+        Stacks are used in algorithms to evaluate postfix (Reverse Polish Notation) and infix expressions. They help manage operator precedence and parentheses during parsing.
+        4)Backtracking Algorithms:
+
+        Stacks are often used in backtracking algorithms (e.g., solving puzzles like the N-Queens problem) to keep track of choices made and to backtrack when needed.
+    Queue Applications
+        1)Task Scheduling:
+
+        Operating systems use queues to manage processes and threads. When a process is ready to execute, it's added to the ready queue, and the CPU scheduler dequeues it for execution.
+        2)Print Queue:
+
+        In printers, documents sent for printing are managed in a queue. The first document sent to the printer is the first one to be printed (FIFO).
+    Linked List Applications:
+        1)Dynamic Memory Allocation:
+
+        Linked lists are used in memory management systems (like malloc/free in C). They allow the efficient allocation and deallocation of memory blocks.
+        2)Implementing Data Structures:
+
+        Stacks and queues can be implemented using linked lists. This allows for dynamic sizing and efficient operations without the need for array resizing.
+        3)Navigation Systems:
+
+        Doubly linked lists can be used in navigation systems (like web browsers) to keep track of the back and forward history.
+        3)Social Networks:
+
+        Linked lists can represent relationships (friends, followers) in social networks, where each user can be a node linked to others.
+3) Heap ==> Heap is tree based data structure which satisfy the heap property. It is implemented as complete binary tree. 
+
+    In the Min heap each node is smaller than or equal to its children node .
+    In the Max heap each node is greater than or equal to its children node .
+    But it is easy to explain in the array rather than the creating the structure for tree as left child is at 2i+1 and right at 2i+2 and parent at (i-1)/2.
+    Insertion :- 1) insert element to end of heap . 2) heapify Up (bubble up) i.e. compare the element with its parent and swap if necessary.
+    Deletion :- 1) Replace the root with the last element. 2) Remove the last element. 3) Heapify Down (bubble down) compare the root with its children 
+                and then swap them. 
+    Both of these operation takes O(log n) time . 
+    Space takes O(n) .
+
+Project 1 : - 
+    We have implemented this project according to rules assigned by CET cell for admission of students in collage . Students get admitted according the their scores and category . But the score have more preference .  Their is certain amount of quota is assigned to each category . 
+    While admitting the student do not directly go through the particular category which he/she belong but it goes through series of process .
+    For each category there is cutoff . While  at the beginning each student is considered to be in the open category if he get more than the cutoff of open category and there is place for open category then student is get admitted in open category .
+    If he did not get admitted in open category then the student goes to the particular category he or she belong if there is place then he get admitted in collage . 
+    After this there are some place are vacant or some student get promoted to higher collage so they also create vacancy To fill such vacany stop round is get conducted .
+    In this round student from other collage and also the student from the same collage with lower branch try to apply the higher branch . For that purpose Same rule as the above is implemented but with no preference of category only according to the scores. 
+    So we place the student in the priority queue according to their marks then the student goes through catagorical system . 
